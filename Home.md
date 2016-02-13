@@ -1,1 +1,5 @@
-Welcome to the koreatech-ev wiki!
+Application Framework : Spring Framework
+
+Database : MySQL
+
+Build : Maven
