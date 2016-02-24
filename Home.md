@@ -5,3 +5,8 @@ Database : MySQL 5.5
 Build : Maven
 
 Java : jdk 1.8
+
+STS : 3.7.2
+
+Tomcat 8.0
+
