@@ -1,5 +1,7 @@
-Application Framework : Spring Framework
+Application Framework : Spring Framework 4.1.4
 
-Database : MySQL
+Database : MySQL 5.5
 
 Build : Maven
+
+Java : jdk 1.8
