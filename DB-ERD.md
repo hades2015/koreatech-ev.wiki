@@ -1,1 +1,1 @@
-<img width="763" alt="koreatech db erd" src="https://cloud.githubusercontent.com/assets/17001118/13027662/a4f0ab60-d29a-11e5-9a85-dcaaee0993cf.png">
+<img width="763" alt="koreatech db erd" src="https://cloud.githubusercontent.com/assets/17001118/13462611/8bd3ea68-e0cb-11e5-892a-0d0e3eee08d1.png">
