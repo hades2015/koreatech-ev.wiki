@@ -9,7 +9,9 @@ Student | /student/update | GET | 회원정보 수정 뷰
 Student | /student/update | POST | 회원정보 수정 요청
 Student | /student/logout | GET | 로그아웃
 Student | /student/delete | POST | 회원탈퇴
-Evaluation | /evaluation/create | GET | 이슈생성 뷰
-Evaluation | /evaluation/create | POST | 이슈생성 요청
-Evaluation | /evaluation/evaluation_list_json | GET | 프로젝트의 모든 이슈 목록
-Evaluation | /evaluation/evaluationId | GET | 이슈 뷰
+Evaluation | /evaluation/create | GET | 강의평가 생성 뷰
+Evaluation | /evaluation/create | POST | 강의평가 생성 요청
+Evaluation | /evaluation/evaluation_list_json | GET | 강의 평가 목록
+Evaluation | /evaluation/evaluationId | GET | 강의평가 조회(수정) 뷰
+Evaluation | /evaluation/update_title | POST | 강의평가 제목 수정
+Evaluation | /evaluation/update_description | POST | 강의평가 내용 수정
