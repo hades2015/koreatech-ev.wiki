@@ -1,9 +1,9 @@
 분류 | URL | Method | 목적
 ----|----|----|----
-Student | /student/login | GET | 로그인 뷰
-Student | /student/login | POST | 로그인 체크
-Student | /student/signup | GET | 회원가입 뷰
-Student | /student/signup | POST | 회원가입 유효성체크
+Student | /login | GET | 로그인 뷰
+Student | /login | POST | 로그인 체크
+Student | /signup | GET | 회원가입 뷰
+Student | /signup | POST | 회원가입 유효성체크
 Student | /student/check_name | POST | 아이디 중복체크
 Student | /student/update | GET | 회원정보 수정 뷰
 Student | /student/update | POST | 회원정보 수정 요청
