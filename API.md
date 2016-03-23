@@ -9,6 +9,7 @@ Student | /student/update | GET | 회원정보 수정 뷰
 Student | /student/update | POST | 회원정보 수정 요청
 Student | /student/logout | GET | 로그아웃
 Student | /student/delete | POST | 회원탈퇴
+Evaluation | /evaluation| GET | 강의평가 홈 뷰
 Evaluation | /evaluation/create | GET | 강의평가 생성 뷰
 Evaluation | /evaluation/create | POST | 강의평가 생성 요청
 Evaluation | /evaluation/evaluation_list_json | GET | 강의 평가 목록
