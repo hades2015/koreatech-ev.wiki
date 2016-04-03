@@ -13,6 +13,6 @@ Evaluation | /evaluation| GET | 강의평가 홈 뷰
 Evaluation | /evaluation/create | GET | 강의평가 생성 뷰
 Evaluation | /evaluation/create | POST | 강의평가 생성 요청
 Evaluation | /evaluation/evaluation_list_json | GET | 강의 평가 목록
-Evaluation | /evaluation/evaluationId | GET | 강의평가 조회(수정) 뷰
+Evaluation | /evaluation/{evaluationId} | GET | 강의평가 조회(수정) 뷰
 Evaluation | /evaluation/update_title | POST | 강의평가 제목 수정
 Evaluation | /evaluation/update_description | POST | 강의평가 내용 수정
